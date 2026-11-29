@@ -5,7 +5,7 @@
       "name": "base",
       "package": "helix",
       "ecosystem": null,
-      "resolvedVersion": "1.14.0",
+      "resolvedVersion": "1.18.0",
       "via": null,
       "hash": "0x6883da335b415f9d"
     },
@@ -85,9 +85,9 @@
       "name": "dna-gg",
       "package": "dna_gg",
       "ecosystem": "pub",
-      "resolvedVersion": "1.1.1",
+      "resolvedVersion": "1.8.0",
       "via": "dna-audanika",
-      "hash": "0xa4329d4ad27ccd8a"
+      "hash": "0x8a5adeee7fc82ac9"
     },
     {
       "name": "dna-audanika",
@@ -101,9 +101,9 @@
       "name": "dna-plan",
       "package": "dna_plan",
       "ecosystem": "pub",
-      "resolvedVersion": "1.0.0",
+      "resolvedVersion": "4.0.0",
       "via": null,
-      "hash": "0x837a9d9aff97b77b"
+      "hash": "0x96c47a383669f782"
     },
     {
       "name": "self",
@@ -116,10 +116,12 @@
   ],
   "claude": {
     "claudeMdInclude": null,
-    "claudeMdFromDna": true
+    "claudeMdFromDna": true,
+    "blockHash": "0xeb5c415bdbf5ef7a"
   },
-  "baseVersion": "1.14.0",
+  "baseVersion": "1.18.0",
   "baseHash": "0x6883da335b415f9d",
+  "configHash": "0xb8e53c8eb62c8c1f",
   "instances": [
     {
       "path": ".claude/CLAUDE_dna_gg.md",
@@ -127,19 +129,7 @@
     },
     {
       "path": ".claude/CLAUDE_dna_plan.md",
-      "hash": "0xacc338ff5279c9cd"
-    },
-    {
-      "path": ".claude/hooks/pm-prompts.json",
-      "hash": "0x988e344de6ee6200"
-    },
-    {
-      "path": ".claude/hooks/pm-prompts.mjs",
-      "hash": "0x988aed96a8073727"
-    },
-    {
-      "path": ".claude/settings.json",
-      "hash": "0x6c6b768c3e99e867"
+      "hash": "0x7399506c3050e1b4"
     },
     {
       "path": ".claude/skills/blog/SKILL.md",
@@ -151,51 +141,51 @@
     },
     {
       "path": ".claude/skills/gg-cleanup/SKILL.md",
-      "hash": "0x5cb74663151e486a"
+      "hash": "0x634921912309c933"
     },
     {
       "path": ".claude/skills/gg-commit/SKILL.md",
-      "hash": "0x7fbe4b075588fc4d"
+      "hash": "0x2110f9ea606b38cd"
     },
     {
       "path": ".claude/skills/gg-plan-intro/SKILL.md",
-      "hash": "0x46a35e27e503c73f"
+      "hash": "0x2da6ccdbdfa3c774"
     },
     {
       "path": ".claude/skills/gg-plan-jira-export/SKILL.md",
-      "hash": "0x9c87e9734944e899"
+      "hash": "0x65196b21a75ba279"
     },
     {
       "path": ".claude/skills/gg-plan-report/SKILL.md",
-      "hash": "0xa8aef22c24f39cee"
+      "hash": "0xb188a12c8e8c0dd8"
     },
     {
       "path": ".claude/skills/gg-plan-requirements/SKILL.md",
-      "hash": "0x60b17bb8e4d45d84"
+      "hash": "0x5fde70bb02fda14b"
     },
     {
       "path": ".claude/skills/gg-plan-schedule/SKILL.md",
-      "hash": "0xd657b728367ec670"
+      "hash": "0xc969af29565ca6b2"
     },
     {
       "path": ".claude/skills/gg-publish/SKILL.md",
-      "hash": "0xcdef2684fcaaac5a"
+      "hash": "0x7ea44a57ed7d2ae8"
     },
     {
       "path": ".claude/skills/gg-push/SKILL.md",
-      "hash": "0x140e1b8d6cbe222e"
+      "hash": "0xe9bf8d2d00371cf3"
     },
     {
       "path": ".claude/skills/gg-review/SKILL.md",
-      "hash": "0x8583deb0630bba47"
+      "hash": "0x3a4506ccd5c8e1be"
     },
     {
       "path": ".claude/skills/gg-ticket/SKILL.md",
-      "hash": "0xbfbb8b9fd485f87c"
+      "hash": "0xa44f6e5ad54a6d0b"
     },
     {
       "path": ".claude/skills/gg/SKILL.md",
-      "hash": "0x1eb3897cb31ec13b"
+      "hash": "0x99fd7df2f7156e96"
     },
     {
       "path": ".claude/skills/guide/SKILL.md",
@@ -239,7 +229,7 @@
     },
     {
       "path": ".prettierignore",
-      "hash": "0x76a83cb90bd5869d"
+      "hash": "0x818e0dce496d4ed1"
     },
     {
       "path": ".prettierrc",
@@ -256,6 +246,66 @@
     {
       "path": "LICENSE",
       "hash": "0xeadf5bdb5784b340"
+    },
+    {
+      "path": "doc/de/guides/jira-export-guide.md",
+      "hash": "0x822dfdc4d1c87a6f"
+    },
+    {
+      "path": "doc/de/guides/pm-repo-guide.md",
+      "hash": "0x3d6ca4078a21902b"
+    },
+    {
+      "path": "doc/de/guides/report-guide.md",
+      "hash": "0xb3c7fa98cde4de63"
+    },
+    {
+      "path": "doc/de/guides/requirements-guide.md",
+      "hash": "0x9aeb6ccf74cb778e"
+    },
+    {
+      "path": "doc/de/guides/schedule-guide.md",
+      "hash": "0xee7500e041b8bac5"
+    },
+    {
+      "path": "doc/en/guides/jira-export-guide.md",
+      "hash": "0x09a3935988d94c76"
+    },
+    {
+      "path": "doc/en/guides/pm-repo-guide.md",
+      "hash": "0x48cf4c5ee06d0dd8"
+    },
+    {
+      "path": "doc/en/guides/report-guide.md",
+      "hash": "0x0bdb990ef686b15b"
+    },
+    {
+      "path": "doc/en/guides/requirements-guide.md",
+      "hash": "0xa5b0d29653a7d75d"
+    },
+    {
+      "path": "doc/en/guides/schedule-guide.md",
+      "hash": "0xe2ac03b56ff7812b"
+    },
+    {
+      "path": "doc/fa/guides/jira-export-guide.md",
+      "hash": "0x244a845f9ca42b59"
+    },
+    {
+      "path": "doc/fa/guides/pm-repo-guide.md",
+      "hash": "0xd4d833b9cd956f1f"
+    },
+    {
+      "path": "doc/fa/guides/report-guide.md",
+      "hash": "0x14f58e98d204c7f9"
+    },
+    {
+      "path": "doc/fa/guides/requirements-guide.md",
+      "hash": "0xb0d06d0b162dc725"
+    },
+    {
+      "path": "doc/fa/guides/schedule-guide.md",
+      "hash": "0xb4aa53514b319f6b"
     },
     {
       "path": "doc/guides/blog-guide.md",
@@ -275,11 +325,11 @@
     },
     {
       "path": "doc/guides/develop-guide.md",
-      "hash": "0x47f238c48f3a3464"
+      "hash": "0xff25fc9ec5bdd980"
     },
     {
       "path": "doc/guides/develop-without-ai-guide.md",
-      "hash": "0x03ef3cff63e8bcc0"
+      "hash": "0x3162f038a02705b6"
     },
     {
       "path": "doc/guides/dna-guides-guide.md",
@@ -291,7 +341,7 @@
     },
     {
       "path": "doc/guides/for-ai/ai-dev-guide.md",
-      "hash": "0x9538998de60db966"
+      "hash": "0x946a3965c100017b"
     },
     {
       "path": "doc/guides/for-ai/ai-review-guide.md",
@@ -335,7 +385,7 @@
     },
     {
       "path": "doc/guides/install-guide/install-gg-workspace-guide.md",
-      "hash": "0x38265fb358c34596"
+      "hash": "0x32bfb87d860b4e81"
     },
     {
       "path": "doc/guides/install-guide/install-github-cli-guide.md",
@@ -354,32 +404,12 @@
       "hash": "0x013a9b22adfd02d2"
     },
     {
-      "path": "doc/guides/jira-export-guide.md",
-      "hash": "0x48b053eafadc79c9"
-    },
-    {
-      "path": "doc/guides/pm-repo-guide.md",
-      "hash": "0xa023048130478b26"
-    },
-    {
       "path": "doc/guides/readme-dna-guide.md",
       "hash": "0x8c1d35cf37274a64"
     },
     {
       "path": "doc/guides/readme-guide.md",
       "hash": "0x73d326cc5812c01b"
-    },
-    {
-      "path": "doc/guides/report-guide.md",
-      "hash": "0x9006d59fc032b2ed"
-    },
-    {
-      "path": "doc/guides/requirements-guide.md",
-      "hash": "0xe71459f37c4fefa6"
-    },
-    {
-      "path": "doc/guides/schedule-guide.md",
-      "hash": "0xd23b9fdafde6ba37"
     },
     {
       "path": "doc/guides/setup-github-guide.md",
